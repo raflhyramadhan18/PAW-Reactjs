@@ -1,0 +1,228 @@
+:root {
+    --bg: #f6f7fb;
+    --text: #333;
+    --card: #fff;
+    --accent: #007bff;
+    --danger: #dc3545;
+    --border: #ddd;
+  }
+  [data-theme='dark'] {
+    --bg: #1a1a1a;
+    --text: #f1f1f1;
+    --card: #2a2a2a;
+    --border: #444;
+  }
+  
+  body, html, #root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Layout */
+  .app-shell {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  .sidebar {
+    width: 260px;
+    background: var(--card);
+    border-right: 1px solid var(--border);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .logo {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    padding: 0.5rem 0.8rem;
+  }
+  .brand-title {
+    font-weight: 700;
+  }
+  
+  .nav button {
+    display: block;
+    width: 100%;
+    padding: 0.6rem 1rem;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    text-align: left;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .nav button.active {
+    background: var(--accent);
+    color: #fff;
+  }
+  
+  
+  .theme-buttons {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  /* Main */
+  .main {
+    flex: 1;
+    padding: 2rem;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .search {
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--card);
+    width: 40%;
+  }
+  
+  .stats {
+    display: flex;
+    gap: 1rem;
+  }
+  .pill {
+    background: var(--card);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+  }
+
+.pill.blue { background: #2563eb; color: white; }
+.pill.green { background: #16a34a; color: white; }
+.pill.red { background: #dc2626; color: white; }
+.pill.gray { background: #9ca3af; color: white; }
+
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: var(--card);
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  .card.blue { background: #2563eb; color: white; }
+.card.green { background: #16a34a; color: white; }
+.card.red { background: #dc2626; color: white; }
+.card.gray { background: #9ca3af; color: white; }
+
+  .table-card {
+    background: var(--card);
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .table th, .table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  
+  .row-actions {
+    display: flex;
+    gap: 0.4rem;
+  }
+  
+  .btn {
+    border: none;
+    padding: 0.5rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.danger { background: var(--danger); color: #fff; }
+  .btn.ghost {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .modal {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: 12px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .modal input {
+    padding: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+  }
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.6rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+  
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    object-fit: cover;
+    background-color: white;
+    padding: 4px;
+  }
+  
+  .brand-title {
+    font-weight: 700;
+    font-size: 18px;
+  }
+  
